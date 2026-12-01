@@ -94,8 +94,9 @@
   {
     "id": "007",
     "name": "10100M-007-T6",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//7": "WTS Plastic Multi Connector (10-180)"
+    "graphics": "10-180",
+    "description": "WTS Plastic Multi Connector",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "008",
@@ -117,8 +118,9 @@
   {
     "id": "009",
     "name": "10350U-010-T6",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//9": "WTS 3/4in Plastic Filter (10-172)"
+    "graphics": "10-172",
+    "description": "WTS 3/4in Plastic Filter",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "010",
@@ -165,50 +167,58 @@
   {
     "id": "012",
     "name": "K-10750U-013-T6",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//12": "WTS Kit Plastic Multiconnector, Teflon Tape, HFV w/ 1/2in Plastic Shank+3/4in Adapter (10-181)"
+    "graphics": "10-181",
+    "description": "WTS Kit Plastic Multiconnector, Teflon Tape, HFV w/ 1/2in Plastic Shank+3/4in Adapter",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "013",
     "name": "K-10750U-014-T4",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//13": "WTS Kit Plastic Multiconnector, Teflon Tape, HFV w/ 1/2in Plastic Shank+3/4in Adapter, 3/4in Plastic Filter, 1/2in Plastic Shutoff Valve (10-184)"
+    "graphics": "10-184",
+    "description": "WTS Kit Plastic Multiconnector, Teflon Tape, HFV w/ 1/2in Plastic Shank+3/4in Adapter, 3/4in Plastic Filter, 1/2in Plastic Shutoff Valve",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "014",
     "name": "10100M-007-T6 IS",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//14": "WTS INSTRUCTIONS Plastic Multiconnector (10-249)"
+    "graphics": "10-249",
+    "description": "WTS INSTRUCTIONS Plastic Multiconnector",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "015",
     "name": "10100S-008-T12 IS, 10100S-009-T8 IS",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//15": "WTS INSTRUCTIONS 1/2in+3/4in Plastic Shutoff Valve (10-250)"
+    "graphics": "10-250",
+    "description": "WTS INSTRUCTIONS 1/2in+3/4in Plastic Shutoff Valve",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "016",
     "name": "10350U-010-T6 IS",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//16": "WTS INSTRUCTIONS 3/4in Plastic Filter (10-194)"
+    "graphics": "10-194",
+    "description": "WTS INSTRUCTIONS 3/4in Plastic Filter",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "017",
     "name": "10200B-011-P4 IS, 10200B-012-P8 IS, 10200B-019-T4 IS",
-    "youtube": "https://fluidmaster.com/shop/",
-    "//17": "WTS INSTRUCTIONS 1/3HP+1/6HP Booster Pump (10-232)"
+    "graphics": "10-232",
+    "description": "WTS INSTRUCTIONS 1/3HP+1/6HP Booster Pump",
+    "youtube": "https://fluidmaster.com/shop/"
   },
   {
     "id": "018",
     "name": "PRO SERIES Contest",
-    "youtube": "http://proseriescontest.fluidmaster.com/ahkopf",
-    "//18": "Pro Series Contest Form (Aaron)"
+    "graphics": "",
+    "description": "Pro Series Contest Form (Aaron)",
+    "youtube": "http://proseriescontest.fluidmaster.com/ahkopf"
   },
   {
     "id": "019",
     "name": "K-400N-063-T5",
-    "youtube": "https://fluidmaster.com/",
-    "//19": "Stealth Seal + Fill Valve Kit Instruction Booklet (4-3845)"
+    "graphics": "4-3845",
+    "description": "Stealth Seal + Fill Valve Kit Instruction Booklet",
+    "youtube": "https://fluidmaster.com/"
   },
   {
     "id": "020",
@@ -226,26 +236,30 @@
   {
     "id": "021",
     "name": "K-400N-063-T5",
-    "youtube": "https://fluidmaster.com/",
-    "//21": "Stealth Seal + Fill Valve Kit Carton (4-3844)"
+    "graphics": "4-3844",
+    "description": "Stealth Seal + Fill Valve Kit Carton",
+    "youtube": "https://fluidmaster.com/"
   },
   {
     "id": "022",
     "name": "K-400H-043-T4",
-    "youtube": "https://www.youtube.com/watch?v=pnXOrPvJtzA&t=5s",
-    "//22": "Super Flapper Kit IB (4-3608)"
+    "graphics": "4-3608",
+    "description": "Super Flapper Kit IB",
+    "youtube": "https://www.youtube.com/watch?v=pnXOrPvJtzA&t=5s"
   },
   {
     "id": "023",
     "name": "K-400H-056-T4",
-    "youtube": "https://www.youtube.com/watch?v=pnXOrPvJtzA&t=5s",
-    "//23": "Super Flapper Kit IB FR-CAN (5-4205)"
+    "graphics": "5-4205",
+    "description": "Super Flapper Kit IB FR-CAN",
+    "youtube": "https://www.youtube.com/watch?v=pnXOrPvJtzA&t=5s"
   },
   {
     "id": "024",
     "name": "7110A-009-B100",
-    "youtube": "https://www.fluidmaster.com/products/toilet/repair-parts/7110a-setfast-toilet-bolts/",
-    "//24": "Set Fast Bolts (7-1601)"
+    "graphics": "7-1601",
+    "description": "Set Fast Bolts",
+    "youtube": "https://www.fluidmaster.com/products/toilet/repair-parts/7110a-setfast-toilet-bolts/"
   },
   {
     "id": "025",

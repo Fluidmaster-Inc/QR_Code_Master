@@ -1,6 +1,7 @@
 [
   {
     "id": "001",
+    "type": "packaging",
     "name": "510V-017",
     "graphics": "5-4259",
     "description": "Stealth Seal QR Code",
@@ -14,6 +15,7 @@
   },
   {
     "id": "002",
+    "type": "packaging",
     "name": "K-400H-060",
     "graphics": "4-3778",
     "description": "All In One Kit USA QR Code",
@@ -27,6 +29,7 @@
   },
   {
     "id": "003",
+    "type": "packaging",
     "name": "K-400H-061",
     "graphics": "",
     "description": "All In One Kit French Canadian QR Code",
@@ -34,6 +37,7 @@
   },
   {
     "id": "004",
+    "type": "packaging",
     "name": "10750U-001, 10750V-002, 10751U-003,10751V-004",
     "graphics": "10-141, 10-143, 10-144, 10-145",
     "description": "Powerfill QR Codes",
@@ -59,6 +63,7 @@
   },
   {
     "id": "005",
+    "type": "packaging",
     "name": "8300W-013, 8100B-012",
     "graphics": "12-369, 12-366",
     "description": "Flush And Sparkle System QR Codes",
@@ -76,6 +81,7 @@
   },
   {
     "id": "006",
+    "type": "packaging",
     "name": "8302, 8102",
     "graphics": "12-352, 12-197",
     "description": "Flush And Sparkle Refills QR Codes",
@@ -208,6 +214,7 @@
   },
   {
     "id": "018",
+    "type": "media",
     "name": "PRO SERIES Contest",
     "graphics": "",
     "description": "Pro Series Contest Form (Aaron)",
@@ -222,6 +229,7 @@
   },
   {
     "id": "020",
+    "type": "packaging",
     "name": "K-400H-058-T4",
     "graphics": "4-3698",
     "description": "RFID Super Flapper Kit",
@@ -263,6 +271,7 @@
   },
   {
     "id": "025",
+    "type": "packaging",
     "name": "513A-016 Mansfield",
     "graphics": "5-4030, 5-4081",
     "description": "Mansfield 3in Flapper",
@@ -280,6 +289,7 @@
   },
   {
     "id": "026",
+    "type": "packaging",
     "name": "513A-016 CATO",
     "graphics": "5-4030, 5-4081",
     "description": "CATO 3in Flapper",

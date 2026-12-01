@@ -2,38 +2,94 @@
   {
     "id": "001",
     "name": "510V-017",
+    "graphics": "5-4259",
+    "description": "Stealth Seal QR Code",
     "youtube": "https://www.youtube.com/watch?v=tlZfQYqLI0E",
-    "//1": "Stealth Seal QR Code"
+    "pairs": [
+      {
+        "sku": "510V-017",
+        "graphics": "5-4259"
+      }
+    ]
   },
   {
     "id": "002",
     "name": "K-400H-060",
+    "graphics": "4-3778",
+    "description": "All In One Kit USA QR Code",
     "youtube": "https://www.youtube.com/watch?v=ta99sWz9zXQ",
-    "//2": "All In One Kit USA QR Code"
+    "pairs": [
+      {
+        "sku": "K-400H-060",
+        "graphics": "4-3778"
+      }
+    ]
   },
   {
     "id": "003",
-    "name": "K-400H-61",
-    "youtube": "https://www.youtube.com/watch?v=AabLItDN-qk",
-    "//3": "All In One Kit French Canadian QR Code"
+    "name": "K-400H-061",
+    "graphics": "",
+    "description": "All In One Kit French Canadian QR Code",
+    "youtube": "https://www.youtube.com/watch?v=AabLItDN-qk"
   },
   {
     "id": "004",
     "name": "10750U-001, 10750V-002, 10751U-003,10751V-004",
+    "graphics": "10-141, 10-143, 10-144, 10-145",
+    "description": "Powerfill QR Codes",
     "youtube": "https://www.youtube.com/watch?v=4LREgY3QwHM",
-    "//4": "Powerfill QR Codes"
+    "pairs": [
+      {
+        "sku": "10750U-001",
+        "graphics": "10-141"
+      },
+      {
+        "sku": "10750V-002",
+        "graphics": "10-143"
+      },
+      {
+        "sku": "10751U-003",
+        "graphics": "10-144"
+      },
+      {
+        "sku": "10751V-004",
+        "graphics": "10-145"
+      }
+    ]
   },
   {
     "id": "005",
     "name": "8300W-013, 8100B-012",
+    "graphics": "12-369, 12-366",
+    "description": "Flush And Sparkle System QR Codes",
     "youtube": "https://www.youtube.com/watch?v=Uz6AI2WtEmQ&t=1s",
-    "//5": "Flush And Sparkle System QR Codes"
+    "pairs": [
+      {
+        "sku": "8300W-013",
+        "graphics": "12-369"
+      },
+      {
+        "sku": "8100B-012",
+        "graphics": "12-366"
+      }
+    ]
   },
   {
     "id": "006",
     "name": "8302, 8102",
+    "graphics": "12-352, 12-197",
+    "description": "Flush And Sparkle Refills QR Codes",
     "youtube": "https://fluidmaster.com/shop/product/flush-n-sparkle-refills/?attribute_quantity=4-pack&attribute_style=bleach",
-    "//6": "Flush And Sparkle Refills QR Codes"
+    "pairs": [
+      {
+        "sku": "8302",
+        "graphics": "12-352"
+      },
+      {
+        "sku": "8102",
+        "graphics": "12-197"
+      }
+    ]
   },
   {
     "id": "007",
@@ -44,8 +100,19 @@
   {
     "id": "008",
     "name": "10100S-008-T12, 10100S-009-T8",
+    "graphics": "10-177, 10-179",
+    "description": "WTS 1/2in+3/4in Plastic Shutoff Valve (10-177, 10-179)",
     "youtube": "https://fluidmaster.com/shop/",
-    "//8": "WTS 1/2in+3/4in Plastic Shutoff Valve (10-177, 10-179)"
+    "pairs": [
+      {
+        "sku": "10100S-008-T12",
+        "graphics": "10-177"
+      },
+      {
+        "sku": "10100S-009-T8",
+        "graphics": "10-179"
+      }
+    ]
   },
   {
     "id": "009",
@@ -56,14 +123,44 @@
   {
     "id": "010",
     "name": "10200B-011-P3, 10200B-012-P4",
+    "graphics": "10-247, 10-248",
+    "description": "WTS 1/3HP+1/6HP Booster Pump (10-247, 10-248)",
     "youtube": "https://fluidmaster.com/shop/",
-    "//10": "WTS 1/3HP+1/6HP Booster Pump (10-247, 10-248)"
+    "pairs": [
+      {
+        "sku": "10200B-011-P3",
+        "graphics": "10-247"
+      },
+      {
+        "sku": "10200B-012-P4",
+        "graphics": "10-248"
+      }
+    ]
   },
   {
     "id": "011",
     "name": "10101Z-018-T20, 10101Z-017-T30, 10101Y-016-T24, 10101Y-015-T40",
+    "graphics": "10-174, 10-197, 10-196, 10-195",
+    "description": "WTS 1/2in+3/4in Brass Spring/Bell Check Valve (10-174, 10-197, 10-196, 10-195)",
     "youtube": "https://fluidmaster.com/shop/",
-    "//11": "WTS 1/2in+3/4in Brass Spring/Bell Check Valve (10-174, 10-197, 10-196, 10-195)"
+    "pairs": [
+      {
+        "sku": "10101Z-018-T20",
+        "graphics": "10-174"
+      },
+      {
+        "sku": "10101Z-017-T30",
+        "graphics": "10-197"
+      },
+      {
+        "sku": "10101Y-016-T24",
+        "graphics": "10-196"
+      },
+      {
+        "sku": "10101Y-015-T40",
+        "graphics": "10-195"
+      }
+    ]
   },
   {
     "id": "012",
@@ -116,8 +213,15 @@
   {
     "id": "020",
     "name": "K-400H-058-T4",
+    "graphics": "4-3698",
+    "description": "RFID Super Flapper Kit",
     "youtube": "https://fluidmaster.com/products/toilet/repair-kits/universal-toilet-flapper-k-400h-fill-valve-flapper-fluidmaster/",
-    "//20": "RFID Super Flapper Kit"
+    "pairs": [
+      {
+        "sku": "K-400H-058-T4",
+        "graphics": "4-3698"
+      }
+    ]
   },
   {
     "id": "021",
@@ -145,14 +249,36 @@
   },
   {
     "id": "025",
-    "name": "513A-016 Mansfield 3in Flapper",
+    "name": "513A-016 Mansfield",
+    "graphics": "5-4030, 5-4081",
+    "description": "Mansfield 3in Flapper",
     "youtube": "https://youtu.be/MJW7CtYkHPA",
-    "//25": "5-4030 & 5-4081"
+    "pairs": [
+      {
+        "sku": "513A-016 Mansfield",
+        "graphics": "5-4030"
+      },
+      {
+        "sku": "513A-016 Mansfield",
+        "graphics": "5-4081"
+      }
+    ]
   },
   {
     "id": "026",
-    "name": "513A-016 CATO 3in Flapper",
+    "name": "513A-016 CATO",
+    "graphics": "5-4030, 5-4081",
+    "description": "CATO 3in Flapper",
     "youtube": "https://youtu.be/-ZvByxQMCB0",
-    "//26": "5-4030 & 5-4081"
+    "pairs": [
+      {
+        "sku": "513A-016 CATO",
+        "graphics": "5-4030"
+      },
+      {
+        "sku": "513A-016 CATO",
+        "graphics": "5-4081"
+      }
+    ]
   }
 ]
